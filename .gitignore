@@ -1,0 +1,47 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets
+datasets/*.csv
+datasets/*.zip
+datasets/*.xlsx
+
+# Trained ML models
+saved_models/*.pkl
+saved_models/*.joblib
+saved_models/*.json
+
+# Database backups
+*.sql
+*.dump
+
+# IDE settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
